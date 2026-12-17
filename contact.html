@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Send Me a Message</h2>
+        <form onsubmit="alert('Thank you for your message!'); return false;">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Message:</label>
+            <textarea name="message" required></textarea>
+
+            <p>Select your interests:</p>
+            <input type="checkbox" name="interest" value="Web Design"> Web Design
+            <input type="checkbox" name="interest" value="Programming"> Programming
+            <input type="checkbox" name="interest" value="Database"> Database
+
+            <p>Preferred Contact Method:</p>
+            <input type="radio" name="method" value="Email" required> Email
+            <input type="radio" name="method" value="Phone"> Phone
+
+            <p>Department:</p>
+            <select name="department">
+                <option>CSE</option>
+                <option>EEE</option>
+                <option>BBA</option>
+                <option>Other</option>
+            </select>
+
+            <br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            <button type="button" onclick="alert('Hello! Thanks for visiting.')">Alert</button>
+        </form>
+    </main>
+
+    <footer>Copyright &copy; 2026 My Portfolio</footer>
+</body>
+</html>
